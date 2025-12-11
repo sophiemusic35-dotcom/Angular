@@ -1,59 +1,52 @@
-# MyApp
+MyApp
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.0.2.
+Este proyecto fue generado utilizando Angular CLI
+ versión 21.0.2.
 
-## Development server
+🚀 Servidor de Desarrollo
 
-To start a local development server, run:
+Para iniciar un servidor local de desarrollo:
 
-```bash
 ng serve
-```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
 
-## Code scaffolding
+Cuando el servidor esté en funcionamiento, abre tu navegador en:
+👉 http://localhost:4200/
+La aplicación se recargará automáticamente al detectar cambios en los archivos fuente.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+🧱 Generación de Código
 
-```bash
-ng generate component component-name
-```
+Angular CLI permite generar componentes, directivas, tuberías y más mediante plantillas (schematics).
+Para crear un nuevo componente:
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+ng generate component nombre-del-componente
 
-```bash
+
+Lista completa de opciones:
+
 ng generate --help
-```
 
-## Building
+📦 Compilación
 
-To build the project run:
+Para compilar el proyecto:
 
-```bash
 ng build
-```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
-## Running unit tests
+Esto generará los artefactos dentro del directorio dist/.
+El modo producción optimiza la aplicación para obtener un mejor rendimiento.
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+🧪 Pruebas Unitarias
 
-```bash
+Para ejecutar pruebas unitarias con Vitest:
+
 ng test
-```
 
-## Running end-to-end tests
+🔍 Pruebas End-to-End (e2e)
 
-For end-to-end (e2e) testing, run:
+Para ejecutar pruebas end-to-end:
 
-```bash
 ng e2e
-```
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Nota: Angular CLI no incluye un framework e2e por defecto. Puedes integrar cualquiera que prefieras (Cypress, Playwright, etc.).
